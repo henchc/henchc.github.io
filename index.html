@@ -1,96 +1,163 @@
----
-layout: default
----
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christopher Hench</title>
+<meta name="description" content="Christopher Hench is a machine learning scientist, and a medievalist by training.">
+<link rel="canonical" href="https://henchc.github.io/">
+<meta property="og:title" content="Christopher Hench">
+<meta property="og:description" content="A machine learning scientist, and a medievalist by training.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://henchc.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/junicode-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main class="page">
 
-<div class="header">
-    <h1>{{ site.name }}</h1>
-    <ul>
-        {% for item in site.data.navigation %}
-        <li>
-            <a href="{{ item.url }}">{{ item.title }}</a>
-        </li>
-        {% endfor %}
-    </ul>
+<header>
+  <h1>Christopher Hench</h1>
+</header>
+
+<ul class="out">
+  <li><a href="https://www.linkedin.com/in/christopher-hench-phd-74a1b725/">LinkedIn</a></li>
+  <li><a href="https://scholar.google.com/citations?user=ZShNKy0AAAAJ&amp;hl=en">Google Scholar</a></li>
+  <li><a href="https://github.com/henchc">GitHub</a></li>
+</ul>
+
+<figure class="verse">
+  <p class="line" lang="gmh" aria-label="Uns ist in alten mæren wunders vil geseit: To us in old tales many wonders are told">
+    <span class="w" aria-hidden="true"><span class="syls"><span class="s"><i class="m">x</i>Uns</span></span><span class="g">to us</span></span>
+    <span class="w" aria-hidden="true"><span class="syls"><span class="s lift"><i class="m">x́</i>ist</span></span><span class="g">is</span></span>
+    <span class="w" aria-hidden="true"><span class="syls"><span class="s"><i class="m">x</i>in</span></span><span class="g">in</span></span>
+    <span class="w" aria-hidden="true"><span class="syls"><span class="s lift"><i class="m">x́</i>al</span><span class="s"><i class="m">x</i>ten</span></span><span class="g">old</span></span>
+    <span class="w" aria-hidden="true"><span class="syls"><span class="s lift"><i class="m">x́</i>mæ</span><span class="s"><i class="m">x</i>ren</span></span><span class="g">tales</span></span>
+    <span class="w cae" aria-hidden="true"><span class="syls"><span class="s lift"><i class="m">x́</i>wun</span><span class="s"><i class="m">x</i>ders</span></span><span class="g">of wonder</span></span>
+    <span class="w" aria-hidden="true"><span class="syls"><span class="s lift"><i class="m">x́</i>vil</span></span><span class="g">much</span></span>
+    <span class="w" aria-hidden="true"><span class="syls"><span class="s"><i class="m">x</i>ge</span><span class="s lift"><i class="m">x́</i>seit</span></span><span class="g">told</span></span>
+  </p>
+</figure>
+
+<div class="about">
+  <p>I helped build three generations of Amazon’s LLMs (Titan, Nova, and Nova 2), leading the science behind Nova’s coding and agentic software development. Before that, I worked on internationalization and NLU for Alexa. I came to machine learning from medieval literature, where my <a href="https://escholarship.org/uc/item/13c6h2z2">dissertation</a> at Berkeley explored the sound and meter of Middle High German poetry. As a continuing passion of mine, I also run <a href="https://canesnobiles.com"><span class="press">Canes Nobiles</span></a>, a book press that publishes interlinear editions of ancient and medieval texts.</p>
 </div>
 
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+<section aria-labelledby="work">
+  <h2 id="work">Work</h2>
+  <ul>
+    <li>
+      <span class="what">Principal Scientist, Amazon AGI
+        <span class="note">Lead scientist for Nova’s coding and agentic software development.</span></span>
+      <span class="when">2024–</span>
+    </li>
+    <li>
+      <span class="what">Senior Applied Scientist, Amazon AGI
+        <span class="note">Tech lead for the agentic capabilities of Titan Text Premier and the first Nova models.</span></span>
+      <span class="when">2021–2024</span>
+    </li>
+    <li>
+      <span class="what">Research Scientist, Alexa
+        <span class="note">Multilingual language understanding for third-party skills, and the <a href="https://arxiv.org/abs/2204.08582">MASSIVE</a> dataset.</span></span>
+      <span class="when">2019–2021</span>
+    </li>
+    <li>
+      <span class="what">Language Engineer, Alexa
+        <span class="note">Created <a href="https://www.amazon.science/blog/tools-for-generating-synthetic-data-helped-bootstrap-alexas-new-language-releases">synthetic data</a> for Alexa’s new languages.</span></span>
+      <span class="when">2018–2019</span>
+    </li>
+    <li>
+      <span class="what">Postdoctoral Scholar and Data Science Fellow, UC Berkeley
+        <span class="note">At the <a href="https://dlab.berkeley.edu/">D-Lab</a> and the <a href="https://bids.berkeley.edu/">Berkeley Institute for Data Science</a>.</span></span>
+      <span class="when">2016–2018</span>
+    </li>
+  </ul>
+</section>
 
-  ga('create', 'UA-85161205-1', 'auto');
-  ga('send', 'pageview');
+<section aria-labelledby="papers">
+  <h2 id="papers">Papers</h2>
+  <ul>
+    <li>
+      <span class="what"><a href="https://aclanthology.org/2025.findings-emnlp.1099/">MASSIVE-Agents: A Benchmark for Multilingual Function-Calling in 52 Languages</a>
+        <span class="note">Findings of EMNLP</span></span>
+      <span class="when">2025</span>
+    </li>
+    <li>
+      <span class="what"><a href="https://aclanthology.org/2025.findings-acl.995/">Tree-of-Prompts: Abstracting Control-Flow for Prompt Optimization</a>
+        <span class="note">Findings of ACL</span></span>
+      <span class="when">2025</span>
+    </li>
+    <li>
+      <span class="what"><a href="https://arxiv.org/abs/2506.12103">The Amazon Nova Family of Models: Technical Report and Model Card</a>
+        <span class="note">arXiv</span></span>
+      <span class="when">2025</span>
+    </li>
+    <li>
+      <span class="what"><a href="https://arxiv.org/abs/2204.08582">MASSIVE: A 1M-Example Multilingual Natural Language Understanding Dataset with 51 Typologically-Diverse Languages</a>
+        <span class="note">ACL</span></span>
+      <span class="when">2023</span>
+    </li>
+    <li>
+      <span class="what"><a href="https://www.frontiersin.org/articles/10.3389/fdigh.2018.00019/full">A Metrical Analysis of Medieval German Poetry Using Supervised Learning</a>
+        <span class="note">Frontiers in Digital Humanities</span></span>
+      <span class="when">2018</span>
+    </li>
+    <li>
+      <span class="what"><a href="https://aclanthology.org/W17-2207/">Phonological Soundscapes in Medieval Poetry</a>
+        <span class="note">LaTeCH-CLfL, ACL</span></span>
+      <span class="when">2017</span>
+    </li>
+    <li>
+      <span class="what"><a href="https://aclanthology.org/W16-0201/">Supervised Machine Learning for Hybrid Meter</a>
+        <span class="note">With Alex Estes. CLfL, NAACL</span></span>
+      <span class="when">2016</span>
+    </li>
+  </ul>
+</section>
 
-</script>
+<section aria-labelledby="other">
+  <h2 id="other">Other work</h2>
+  <ul>
+    <li>
+      <span class="what"><a href="https://canesnobiles.com"><span class="press">Canes Nobiles</span></a>
+        <span class="note">Interlinear editions of ancient and medieval texts.</span></span>
+      <span class="when">2026–</span>
+    </li>
+    <li>
+      <span class="what"><a href="https://github.com/henchc/syllabipy">SyllabiPy</a>
+        <span class="note">Syllabification algorithms that work across languages.</span></span>
+      <span class="when">2016</span>
+    </li>
+    <li>
+      <span class="what">Subtitles for the DEFA Film Library
+        <span class="note">English translations and subtitles for more than twenty East German films.</span></span>
+      <span class="when">2013–2016</span>
+    </li>
+  </ul>
+</section>
 
-I'm a former postdoctoral scholar at UC Berkeley's <a href="http://dlab.berkeley.edu/people/chris-hench" target="_blank">D-Lab</a> and a <a href="https://bids.berkeley.edu/people/christopher-hench" target="_blank">Data Science Fellow</a> at the <a href="https://bids.berkeley.edu/" target="_blank">Berkeley Institute for Data Science</a>. I also coordinated the module development as part of the <a href="http://data.berkeley.edu/" target="_blank">Data Science Education Program</a> at UC Berkeley.
-<br><br>
-<br><br>
-What I'm working on now:
-<br><br>
-<ul>
-  <li>soundscapes of middle high german</li>
-  <li>intertextuality</li>
-  <li>prosody and poetic meter</li>
-  <li>NLP domain adaptation</li>
-</ul>
-<br><br>
-Programming workshops I've taught/(co-)curated:
-<br><br>
-<ul>
-  <li><a href="https://github.com/henchc/textxd-2017" target="_blank">Pre-TextXD Workshop</a></li>
-  <li><a href="https://github.com/henchc/CDIPS-2017-Scraping-NLP" target="_blank">Web Scraping and NLP</a></li>
-  <li><a href="https://github.com/Data-on-the-Mind/2017-summer-workshop" target="_blank">Collecting Data from the Web</a></li>
-  <iframe width="420" height="315"
-  src="https://www.youtube.com/embed/do5Bom0OdjQ">
-  </iframe>
-  <li><a href="https://github.com/dlab-berkeley/python-machine-learning" target="_blank">Machine Learning in Python</a></li>
-  <li><a href="https://github.com/dlab-berkeley/python-intensive" target="_blank">Python Intensive</a></li>
-  <li><a href="https://github.com/henchc/workshops" target="_blank">Introduction to Text Analysis in Python</a></li>
-  <li><a href="https://github.com/dlab-berkeley/git-fundamentals" target="_blank">Git Fundamentals</a></li>
-  <li><a href="https://github.com/dlab-berkeley/programming-fundamentals" target="_blank">Programming Fundamentals (Bash)</a></li>
-  <li><a href="https://github.com/henchc/NLP-Feature-Extraction" target="_blank">NLP Feature Extraction</a></li>
-  <li><a href="https://github.com/henchc/THW-NLTK" target="_blank">NLP with Python's NLTK</a></li>
-  <li><a href="https://github.com/dlab-berkeley/python-data-from-web" target="_blank">Extracting Data from the Web</a></li>
-</ul>
-<br><br>
-Websites I've developed (WordPress):
-<br><br>
-<ul>
-  <li><a href="http://middleagesinthewiderworld.org" target="_blank">
-    <img src="img/maww.png" alt="maww" style="width:400px;height:200px;"></a>
+<section aria-labelledby="education">
+  <h2 id="education">Education</h2>
+  <ul>
+    <li>
+      <span class="what">University of California, Berkeley
+        <span class="note">PhD, German Literature and Medieval Studies</span></span>
+      <span class="when">2017</span>
+    </li>
+    <li>
+      <span class="what">University of Massachusetts Amherst
+        <span class="note">MA, German and Scandinavian Studies</span></span>
+      <span class="when">2014</span>
+    </li>
+    <li>
+      <span class="what">Middlebury College
+        <span class="note">BA, Economics and German Studies. Fulbright Fellow in Lübeck the year after.</span></span>
+      <span class="when">2011</span>
+    </li>
+  </ul>
+</section>
 
-      <br><br>
-
-  <li><a href="http://www.thepromiseofcinema.com" target="_blank">
-    <img src="img/poc.png" alt="poc" style="width:400px;height:200px;"></a>
-
-      <br><br>
-
-  <li><a href="http://ijglsa.org" target="_blank">
-    <img src="img/ijglsa.png" alt="ijglsa" style="width:400px;height:200px;"></a>
-</ul>
-<br><br>
-
-<!-- <div class="portfolio">
-    <h1>Web Design:</h1>
-    <ul>
-        {% for websites in site.data.websites %}
-        <li>
-            <a href="{{ websites.url }}">{{ websites.url }}</a>
-        </li>
-        {% endfor %}
-    </ul>
-</div> -->
-<!-- <div class="blog">
-    <h1>Blog Posts:</h1>
-    <ul>
-        {% for post in site.posts %}
-        <li>
-            <span class="date">{{ post.date | date: '%Y %b %d' }}</span> - <a href="{{ post.url }}">{{ post.title }}</a>
-        </li>
-        {% endfor %}
-    </ul>
-</div> -->
-<script src="/assets/js/main.js"></script>
+</main>
+</body>
+</html>
