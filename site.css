@@ -37,10 +37,12 @@ p { margin: 0 0 0.9em; text-wrap: pretty; }
 
 /* ---- the verse: meter over the line, gloss under it ---- */
 .verse { margin: 0 0 clamp(2rem, 5.5vw, 3rem); padding-left: 1.1rem; border-left: 1px solid var(--ink); }
-.verse .line { margin: 0; font-size: clamp(1.1rem, 3.7vw, 1.55rem); line-height: 1.15; }
+/* the long line is its two halves side by side, with a wider gap at the caesura; where the
+   page is too narrow for both, it breaks there and the second half sits indented under the first */
+.verse .line { display: flex; flex-wrap: wrap; column-gap: 1.45em; row-gap: 0.7em; margin: 0; padding-left: 1.5em; font-size: clamp(1.1rem, 3.7vw, 1.55rem); line-height: 1.15; }
+.verse .half:first-child { margin-left: -1.5em; }
 .verse .w { display: inline-flex; flex-direction: column; margin-right: 0.5em; vertical-align: top; }
-/* the caesura of the long line: a wider gap before its second half */
-.verse .cae { margin-left: 0.7em; }
+.verse .half .w:last-child { margin-right: 0; }
 .verse .syls { display: flex; }
 .verse .s { display: flex; flex-direction: column; }
 /* the scansion signs, after Heusler as Mittelhochdeutsche Metrik Online draws them:
